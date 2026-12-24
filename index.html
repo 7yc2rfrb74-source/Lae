@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Anime GO</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="map"></div><div id="hud"><div><b id="level"></b><br><span id="status">Loading…</span></div><button data-act="settings" aria-label="Settings">⚙️</button></div>
+<div id="nearby"></div><main id="panel" hidden></main>
+<dialog id="sheet"></dialog>
+<nav><button data-tab="map">Map</button><button data-tab="collection">Collection</button><button data-tab="battle">Battle</button><button data-tab="inventory">Inventory</button><button data-tab="profile">Profile</button></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script type="module" src="app.js"></script></body></html>
